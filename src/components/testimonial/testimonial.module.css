@@ -1,0 +1,46 @@
+.wrapper{
+    padding: 0;
+}
+
+.reviewCard{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 380px;
+    background-color: #99999933;
+    color: white;
+    padding: 20px;
+    
+}
+.txtWrapper{
+    padding: 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+.star{
+    color: yellow;
+}
+
+.orange{
+    color: #F07232;
+    font-size: 20px;
+}
+
+.sliderContainer {
+    position: relative;
+    width: 100vw; 
+    margin: 0;
+    overflow: hidden;
+   
+
+  }
+
+  .swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centrerer indholdet horisontalt */
+  }
+  

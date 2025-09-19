@@ -1,0 +1,70 @@
+.wrapper {
+  padding: 40px 0;
+}
+
+.txtWrapper {
+  padding: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.orange {
+  color: #f07232;
+}
+
+.accordionWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 20px;
+}
+
+/* Increased height for accordion items to improve layout */
+.accordionItem {
+  height: 100%;
+  background-color: white;
+  overflow: hidden;
+  border-radius: 0;
+}
+
+.accordionButton {
+  width: 100%;
+  background: none;
+  border: none;
+  color: black;
+  padding: 22px;
+  font-size: 20px;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.accordionActive {
+  height: 10vh;
+  background-color: #f07232;
+  color: white;
+  border-radius: 0;
+}
+
+.accordionContainer {
+  display: flex;
+  align-items: center ;
+  justify-content: center;
+  height: 10vh;
+}
+.accordionAnswer {
+  padding: 10px 16px 16px 16px;
+  color: white;
+  font-size: 16px;
+  background-color: black;
+}
+
+.questionText {
+  width: 60%;
+  font-family: quicksand;
+  font-weight: 700;
+}

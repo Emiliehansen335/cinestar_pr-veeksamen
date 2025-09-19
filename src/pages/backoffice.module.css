@@ -1,0 +1,44 @@
+.backofficeContainer {
+  padding: 2rem;
+  background-color: #000;
+  min-height: 100vh;
+}
+
+.anmeldelser {
+  text-align: center;
+  margin-top: 30px;
+  height: 20vw;
+  color: #fff;
+  font-size: 25px;
+  font-family: cormorant;
+  font-weight: 400;
+}
+.addButton {
+    width: 200px;
+    height: 60px;
+  background: #F07232;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(240, 114, 50, 0.25);
+  margin-bottom: 2rem;
+  font-family: 'Cormorant', serif;
+}
+
+.addButton:hover {
+  background: #fff;
+  color: #F07232;
+  box-shadow: 0 4px 16px rgba(240, 114, 50, 0.35);
+}
+
+.blogsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}

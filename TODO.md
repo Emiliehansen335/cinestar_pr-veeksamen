@@ -1,0 +1,3 @@
+- [x] Update BlogForm to accept onClose prop and call it after successful edit in onSubmit
+- [x] Update blogCard to pass onClose={() => setIsEditing(false)} to BlogForm
+- [x] Fix form to allow editing text by using reset with defaultValues and key to form

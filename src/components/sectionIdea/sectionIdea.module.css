@@ -1,0 +1,55 @@
+.ideaText {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    margin: 0 auto;
+    width: 90%;
+}
+
+.ideaText h1 {
+       color: #fff;
+    font-family: cormorant;
+    font-size: 25px;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+.ideaText p {
+    font-family: quicksand;
+    font-weight: 700;
+    font-size: 16px;
+       color: #F07232;
+    margin: 0 auto;
+    margin-bottom: 30px;
+}
+
+.ideaWrapper {
+    padding: 50px 20px;
+}
+
+.ideatext2 {
+font-family: cormorant;
+  font-weight: lighter;
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+align-items: center;
+justify-content: center;
+color: #fff;
+}
+
+
+.text2 {
+      font-weight: lighter;
+    display: flex;
+    gap: 20px;
+    color: #fff;
+}
+
+.ideatext2 h2 {
+      font-weight: lighter;
+}
+.text2 h2 {
+      font-weight: lighter;
+}

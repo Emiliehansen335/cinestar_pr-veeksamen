@@ -1,0 +1,161 @@
+.formContainer {
+    position: relative; 
+    background-image: url("/images/liquifer.png");
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    margin: auto;
+    padding: 40px;
+    margin-top: 20px;
+    width: 100%;
+    z-index: 1; 
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.formContainer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7); 
+    z-index: 1;
+    pointer-events: none; 
+}
+
+.formContainer > * {
+    position: relative;
+    z-index: 2; 
+}
+
+.formTxt{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 20px;
+}
+
+.formTxt h3{
+  color: #F07232;
+}
+
+
+.form {
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    width: 100%;
+}
+
+
+.label {
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+.form input, 
+.form textarea {
+    width: 100%;
+    max-width: 350px;
+    padding: 15px;
+    border: 1px solid grey;
+    border-radius: 4px;
+    color: white;
+    font-size: 14px;
+    background-color: transparent;
+           height: 50px;
+    width: 100px;
+}
+
+textarea {
+    height: 160px;
+    resize: none;
+}
+
+.btnWrapper{
+  padding-bottom: 20px;
+}
+
+.submitbtn {
+    height: 50px;
+    width: 200px;
+    display: flex;
+    justify-content: flex-start;
+    background-color: transparent;
+    color: #F07232;
+    padding: 12px 40px;
+    border: 1px solid #F07232;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* mørk baggrund */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: black;
+  padding: 40px 30px;
+  border-radius: 0px;
+  border: 1px solid grey;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.modal h2 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.modal p {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.modalButton {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #F07232;
+  padding: 12px 64px;
+  border-radius: 0px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.modalButton:hover {
+  background-color: #555;
+}
+
+  
+  ::placeholder {
+    color: white;
+    opacity: 1; 
+  }
+  
